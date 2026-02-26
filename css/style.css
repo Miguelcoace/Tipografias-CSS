@@ -1,0 +1,36 @@
+
+
+@font-face {
+  font-family: 'Akronim';
+  src: url('../fonts/Akronim-Regular.ttf') format('truetype'); 
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+p:first-child {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p:nth-of-type(2) {
+  font-family: Didot, serif;
+}
+
+p:nth-of-type(3) {
+  font-family: FreeMono, monospace;
+}
+
+p:nth-of-type(4) {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+p:nth-of-type(5) {
+  font-family: "Akronim", system-ui;
+  font-size: 24px;
+}
+
+p:nth-of-type(6) {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+}
